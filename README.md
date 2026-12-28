@@ -1,1 +1,1 @@
-# Aprende-mecnica
+# Aprende-mecanica
